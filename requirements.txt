@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+qiskit
+qiskit-aer
+cirq-core
+pennylane
+numpy
